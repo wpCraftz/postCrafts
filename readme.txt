@@ -119,8 +119,10 @@ Please open a topic on the plugin's WordPress.org support forum.
 == Screenshots ==
 
 1. Post List block: arrange your posts in a list view.
-2. Post Grid block: display posts in a grid view.
-3. Advanced post selection tool: select specific posts.
+2. Post Grid block: display posts in a responsive grid.
+3. Advanced post selection: hand-pick and reorder specific posts.
+4. Query builder: filter by category and tag, sort and exclude posts.
+5. Styles: color the category, title, meta and excerpt.
 
 == Changelog ==
 
