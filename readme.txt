@@ -1,118 +1,126 @@
 === PostCrafts - Advanced Post Blocks to Highlight, Summarize and Beautifully Organize Your Posts ===
-Contributors: faisalahmed29, wpcraftz
-Tags: post grid, gutenberg blocks, post blocks, recent posts, news
+Contributors: faisalahmed29
+Tags: post grid, post list, gutenberg blocks, recent posts, ajax pagination
 Requires at least: 5.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Tested up to PHP: 8.3
 Stable tag: 1.1.0
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-PostCrafts is the best post grid, blog designer, news, magazine, and WordPress blog plugin that comes with various Gutenberg blocks.
+Post Grid and Post List blocks with an advanced query builder, AJAX pagination, responsive layout controls and excerpt settings.
 
 == Description ==
 
-PostCrafts is the best news, magazine, and WordPress blog plugin that comes with blog designer packs, post grid blocks, post list blocks, post slider blocks, and numerous Gutenberg blocks.
+PostCrafts adds two blocks to the block editor, Post Grid and Post List, for showing your latest, featured or hand-picked posts on any page. Build the query, style the cards and pick a pagination style, all from the block sidebar, with a live preview that matches the front end.
 
-== 🏆 FEATURES ==
+= Features =
 
-- 2 Gutenberg Blocks
-- Advanced Query Builder
-- Ajax Pagination
-- Excerpt Customization
+- 2 blocks: Post Grid and Post List
+- Advanced query builder
+- AJAX pagination: numbered pages, Load More and arrows
+- Responsive layout and spacing controls
+- Color and typography controls for cards and pagination
+- Excerpt customization
 
-## Advanced Query Builder
+= Advanced Query Builder =
 
-Discover the power of PostCrafts' advanced query builder, where effortlessly showcasing and sorting your posts, pages, or a blend of both becomes seamless. Tailor your display by highlighting specific posts and custom post types with ease, all within any PostCrafts post block.
+Choose exactly which posts each block shows, and in what order.
 
-- Showcase Posts Based on Category
-- Showcase Posts Based on Tags
-- Showcase Posts Based on Category and Tags
-- Showcase Specific Posts
-- Reorder Posts
-- Exclude Posts
-- Exclude Sticky Post
-- Exclude Current Post
+- Show posts from categories
+- Show posts with tags
+- Combine categories and tags with AND / OR
+- Include or exclude categories and tags
+- Pick specific posts and drag them into any order
+- Sort by date or title, ascending or descending
+- Ignore sticky posts, so they are not pinned to the top
+- Exclude the current post
 
-## Ajax Pagination
+= AJAX Pagination =
 
-Unlock a Trio of Ajax Pagination Options with PostCrafts:
+Three pagination styles that load posts without reloading the page:
 
-- Load More
-- Arrow Navigation
-- Numeric Pagination.
+- Numbered pagination
+- Load More button
+- Previous / next arrows
+
+Pagination is keyboard accessible and has screen reader labels. Set its alignment, text color, background color or gradient, and border radius.
+
+= Layout and Styles =
+
+- Columns, column gap and row gap, set separately for desktop, tablet and mobile
+- Category, title, title hover, meta and excerpt colors
+- Responsive title font size
+
+= Excerpt Settings =
+
+Show or hide the excerpt and set its length in words. Manual excerpts are used when a post has one.
 
 = Author =
+
 Developed by [wpCraftz](https://wpcraftz.com/).
 
 = Liked PostCrafts? =
+
 - Join our [Facebook Group](https://www.facebook.com/groups/postcrafts/).
-- Learn from our tutorials on [YouTube Channel](https://www.youtube.com/@wpcraftz).
+- Learn from our tutorials on our [YouTube Channel](https://www.youtube.com/@wpcraftz).
 
-### 📗 Translations
+= Translations =
 
-PostCrafts plugin is compatible with WPML Plugin and also it works perfectly with loco translate plugin. 
-You can Translate PostCrafts on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/post-crafts/).
-
+PostCrafts is translation-ready. You can translate it on [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/postcrafts/).
 
 == Installation ==
 
 = Minimum Requirements =
 
-* WordPress 5.0.0 or greater
-* PHP version 5.6 or greater
-* MySQL version 5.6 or greater
+* WordPress 5.6 or greater
+* PHP 7.4 or greater
 
 = Automatic installation =
 
-Automatic installation is the easiest option as WordPress handles the file transfers itself and you don’t even need to leave your web browser. 
-
-1. Go to your WordPress Plugin installation menu (Dashboard > Plugins > Add New)
-2. In the search field type PostCrafts and press enter.
-3. "Install Now" and then click "Active"
-
+1. In your WordPress dashboard, go to Plugins > Add New.
+2. Search for "PostCrafts".
+3. Click "Install Now", then "Activate".
 
 = Manual installation =
 
-For Manual installation, you download our product from WordPress directory uploading it to your web-server via your FTP or CPanel application.
+1. Download the plugin from the WordPress plugin directory and unzip it.
+2. Upload the `postcrafts` folder to your site's `wp-content/plugins/` directory, by FTP or your hosting file manager.
+3. Activate the plugin from Plugins > Installed Plugins.
 
-1. Download the plugin and unzip it
-2. Using an FTP program or CPanel upload the unzipped plugin folder to your WordPress installation’s wp-content/plugins/ directory.
-3. Activate the plugin from the Plugins menu (Dashboard > Plugins > Installed Plugins) within the WordPress admin.
+= Usage =
+
+1. Edit a page or post with the block editor.
+2. Add the "Post Grid" or "Post List" block from the "Advanced Post Blocks" category.
+3. Set up the query, layout, pagination and styles in the block sidebar.
 
 = Upgrading =
 
-Automatic update working great for this plugin. If you customize the plugin make sure to store a backup before update.
-
-Sometimes because of the permalink issue during the plugin update, just go to WordPress > Settings > Permalinks and hit the ‘Save’ button.
-
+Automatic updates work for this plugin. If you have modified the plugin's files, back them up before updating.
 
 == Frequently Asked Questions ==
 
-= Is this a Gutenberg Blocks plugin? =
+= Is this a block editor (Gutenberg) plugin? =
 
-Yes, but it is a Gutenberg Post Block plugin.  It displays the dynamic post on your page. 
+Yes. PostCrafts adds dynamic post blocks to the block editor. They always show your current posts on the page.
 
-= Where can I request new features? =
+= Does it work with the Classic Editor? =
 
-We are available on the WordPress support forum.
+No. The blocks need the block editor, which is included in WordPress 5.6 and later.
 
-= Where can I report bugs and contribute to the project? =
+= Can I show specific posts in a custom order? =
 
-Bugs can be reported on the WordPress support forum.
+Yes. Click "Select Posts" in the query builder, choose your posts, then use "Sort Posts" to drag them into the order you want.
 
-= Is it working with older version of WordPress? =
+= Where can I request features or report bugs? =
 
-It is a Gutenberg plugin it works great with WordPress version 5.x.x or more. And WordPress older version with Gutenberg plugin.
-
+Please open a topic on the plugin's WordPress.org support forum.
 
 == Screenshots ==
 
-1. Post List Block: arrange yours posts in list view.
-2. Post Grid block: display posts in grid view.
-3. Advanced post selection tool: enables you to select specific posts.
-
+1. Post List block: arrange your posts in a list view.
+2. Post Grid block: display posts in a grid view.
+3. Advanced post selection tool: select specific posts.
 
 == Changelog ==
 
@@ -132,6 +140,7 @@ It is a Gutenberg plugin it works great with WordPress version 5.x.x or more. An
 - Update: Editor preview matches the front end
 - Update: Removed the empty PostCrafts admin page
 - Update: Removed site-wide excerpt length/"more" filters
+- Update: Tested up to WordPress 7.2
 
 = 0.2.0 - 29 April 2024 =
 
