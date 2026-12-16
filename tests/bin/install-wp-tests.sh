@@ -124,10 +124,13 @@ if [ ! -f "$WP_TESTS_DIR/includes/bootstrap.php" ] || [ ! -d "$WP_TESTS_DIR/data
 		SVN_REF="trunk"
 		GIT_REF="heads/trunk"
 	else
-		# Tags drop a trailing ".0" (7.1.0 is tagged "7.1").
-		TAG="${WP_VERSION%.0}"
-		SVN_REF="tags/$TAG"
-		GIT_REF="tags/$TAG"
+		# SVN tags drop a trailing ".0" (7.2.0 is "tags/7.2"); the GitHub mirror always
+		# uses three parts (7.2 is "tags/7.2.0").
+		SVN_REF="tags/${WP_VERSION%.0}"
+		case "$WP_VERSION" in
+			*.*.*) GIT_REF="tags/$WP_VERSION" ;;
+			*) GIT_REF="tags/$WP_VERSION.0" ;;
+		esac
 	fi
 	rm -rf "$WP_TESTS_DIR"
 	mkdir -p "$WP_TESTS_DIR"
